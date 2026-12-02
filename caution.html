@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Access Verification | Dalacharts</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page">
+
+    <div class="navigation">
+        <button class="pill-button" id="logoutButton">
+            Logout
+        </button>
+    </div>
+
+    <div class="caution-container">
+
+        <form id="accessForm">
+
+            <label for="accessCode">
+                Enter the code
+            </label>
+
+            <input
+                type="text"
+                id="accessCode"
+                maxlength="5"
+                minlength="5"
+                pattern="[0-9]{5}"
+                inputmode="numeric"
+                placeholder="-----"
+                autocomplete="off"
+                required
+            >
+
+            <button class="black-button" type="submit">
+                SUBMIT
+            </button>
+
+            <p class="message" id="accessMessage"></p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script type="module" src="js/access.js"></script>
+
+</body>
+</html>
